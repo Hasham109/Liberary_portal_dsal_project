@@ -1,0 +1,51 @@
+ISBN,Title,Author,Year,Category,TotalCopies
+9780132350884,Clean Code,Robert Martin,2008,Programming,5
+9780137081073,The Clean Coder,Robert Martin,2011,Programming,3
+9780134494166,Clean Architecture,Robert Martin,2017,Software Engineering,4
+9780134685991,Effective Python,Brett Slatkin,2019,Programming,3
+9780262046305,Introduction to Algorithms,Thomas Cormen,2022,Algorithms,6
+9780321573513,Algorithms Fourth Edition,Robert Sedgewick,2011,Algorithms,4
+9780131103627,The C Programming Language,Brian Kernighan,1988,Programming,5
+9780201633610,Design Patterns,Erich Gamma,1994,Software Engineering,3
+9780135957059,The Pragmatic Programmer,David Thomas,2019,Software Engineering,4
+9780134757599,Refactoring,Martin Fowler,2018,Software Engineering,3
+9780321125215,Domain-Driven Design,Eric Evans,2003,Software Engineering,2
+9780201616224,Patterns of Enterprise Application Architecture,Martin Fowler,2002,Software Engineering,2
+9781491950357,Building Microservices,Sam Newman,2021,Architecture,3
+9781449373320,Designing Data-Intensive Applications,Martin Kleppmann,2017,Distributed Systems,5
+9780134092669,Operating System Concepts,Abraham Silberschatz,2018,Operating Systems,4
+9780133591620,Modern Operating Systems,Andrew Tanenbaum,2014,Operating Systems,4
+9780132126953,Computer Networks,Andrew Tanenbaum,2010,Networking,3
+9780133594140,Computer Networking A Top-Down Approach,James Kurose,2020,Networking,5
+9780128186305,Computer Organization and Design,David Patterson,2020,Computer Architecture,4
+9780128119051,Computer Architecture A Quantitative Approach,John Hennessy,2017,Computer Architecture,3
+9780133970777,Fundamentals of Database Systems,Ramez Elmasri,2015,Databases,4
+9780078022159,Database System Concepts,Abraham Silberschatz,2019,Databases,3
+9780134610993,Artificial Intelligence A Modern Approach,Stuart Russell,2020,Artificial Intelligence,5
+9780262035613,Deep Learning,Ian Goodfellow,2016,Machine Learning,3
+9781492032649,Hands-On Machine Learning,Aurelien Geron,2022,Machine Learning,4
+9780387310732,Pattern Recognition and Machine Learning,Christopher Bishop,2006,Machine Learning,2
+9780131101630,The Art of Computer Programming Volume 1,Donald Knuth,1997,Algorithms,2
+9780201896848,The Art of Computer Programming Volume 2,Donald Knuth,1997,Algorithms,2
+9780201896855,The Art of Computer Programming Volume 3,Donald Knuth,1998,Algorithms,2
+9780262510875,Structure and Interpretation of Computer Programs,Harold Abelson,1996,Computer Science,3
+9780321486813,Compilers Principles Techniques and Tools,Alfred Aho,2006,Compilers,3
+9781133187790,Introduction to the Theory of Computation,Michael Sipser,2012,Theory,4
+9780073383095,Discrete Mathematics and Its Applications,Kenneth Rosen,2018,Mathematics,5
+9780980232776,Introduction to Linear Algebra,Gilbert Strang,2023,Mathematics,4
+9780321751041,Software Engineering,Ian Sommerville,2015,Software Engineering,4
+9780735619678,Code Complete,Steve McConnell,2004,Software Engineering,3
+9780134685007,Effective Java,Joshua Bloch,2018,Programming,4
+9781491946008,Fluent Python,Luciano Ramalho,2022,Programming,5
+9781593279288,Python Crash Course,Eric Matthes,2023,Programming,6
+9781593275990,Automate the Boring Stuff with Python,Al Sweigart,2019,Programming,4
+9780596516178,JavaScript The Good Parts,Douglas Crockford,2008,Programming,2
+9781491904244,You Don't Know JS Yet,Kyle Simpson,2020,Programming,3
+9780201615869,The Practice of Programming,Brian Kernighan,1999,Programming,3
+9780201700732,The C++ Programming Language,Bjarne Stroustrup,2013,Programming,3
+9781718503106,The Rust Programming Language,Steve Klabnik,2023,Programming,4
+9780134190440,The Go Programming Language,Alan Donovan,2015,Programming,3
+9780136042594,Digital Design,Morris Mano,2017,Digital Logic,4
+9780132543033,Signals and Systems,Alan Oppenheim,1996,Electrical Engineering,3
+9780073529578,Microelectronic Circuits,Adel Sedra,2019,Electrical Engineering,4
+9781119453710,Electric Circuits,James Nilsson,2018,Electrical Engineering,4
