@@ -12,7 +12,11 @@ from app.database import load_library_from_db
 from app.routes import router
 
 
-DEFAULT_DB_PATH = Path(__file__).resolve().parent.parent / "data" / "library.db"
+DEFAULT_DB_PATH = (
+    Path("/tmp/library.db")
+    if os.getenv("VERCEL")
+    else Path(__file__).resolve().parent.parent / "data" / "library.db"
+)
 
 
 def create_app(db_path: str | Path | None = None) -> FastAPI:
