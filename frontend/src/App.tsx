@@ -1,4 +1,4 @@
-import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import { HashRouter, Navigate, Route, Routes } from "react-router-dom";
 import { AppShell } from "./components/AppShell";
 import { ToastProvider } from "./components/Toast";
 import { DashboardPage } from "./pages/DashboardPage";
@@ -12,7 +12,7 @@ import { ReportsPage } from "./pages/ReportsPage";
 export default function App() {
   return (
     <ToastProvider>
-      <BrowserRouter>
+      <HashRouter>
         <AppShell>
           <Routes>
             <Route path="/" element={<Navigate to="/dashboard" replace />} />
@@ -26,7 +26,7 @@ export default function App() {
             <Route path="*" element={<Navigate to="/dashboard" replace />} />
           </Routes>
         </AppShell>
-      </BrowserRouter>
+      </HashRouter>
     </ToastProvider>
   );
 }
