@@ -74,7 +74,29 @@ def init_db(db_path: str | Path) -> None:
                 isbn TEXT,
                 created_at TEXT NOT NULL
             );
+
+            CREATE TABLE IF NOT EXISTS app_meta (
+                key TEXT PRIMARY KEY,
+                value TEXT NOT NULL
+            );
             """
+        )
+
+
+def is_initial_seeded(db_path: str | Path) -> bool:
+    """Return True if the database has already been seeded once."""
+    with get_connection(db_path) as conn:
+        row = conn.execute(
+            "SELECT value FROM app_meta WHERE key = 'initial_seeded'"
+        ).fetchone()
+        return row is not None and row["value"] == "1"
+
+
+def mark_initial_seeded(db_path: str | Path) -> None:
+    """Record that initial sample data has been seeded into this database."""
+    with get_connection(db_path) as conn:
+        conn.execute(
+            "INSERT OR REPLACE INTO app_meta (key, value) VALUES ('initial_seeded', '1')"
         )
 
 

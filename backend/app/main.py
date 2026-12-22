@@ -8,8 +8,13 @@ from pathlib import Path
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.database import load_library_from_db
-from app.routes import router
+from app.database import (
+    is_initial_seeded,
+    load_library_from_db,
+    mark_initial_seeded,
+    seed_sample_data_db,
+)
+from app.routes import DEFAULT_CSV_PATH, router
 
 
 DEFAULT_DB_PATH = (
@@ -46,8 +51,13 @@ def create_app(db_path: str | Path | None = None) -> FastAPI:
         allow_headers=["*"],
     )
 
+    library = load_library_from_db(resolved_db)
+    if os.getenv("VERCEL") and not is_initial_seeded(resolved_db):
+        seed_sample_data_db(resolved_db, library, DEFAULT_CSV_PATH)
+        mark_initial_seeded(resolved_db)
+
     application.state.db_path = resolved_db
-    application.state.library = load_library_from_db(resolved_db)
+    application.state.library = library
     application.include_router(router)
     return application
 

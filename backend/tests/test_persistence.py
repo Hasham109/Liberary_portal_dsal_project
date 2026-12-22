@@ -77,3 +77,22 @@ def test_idempotent_seed_50_books_and_20_members(tmp_path: Path) -> None:
     assert members_added_2 == 0
     assert len(lib.books) == 50
     assert len(lib.members) == 20
+
+
+def test_vercel_cold_start_auto_seeds_empty_db(tmp_path: Path, monkeypatch) -> None:
+    from app.database import delete_book_db
+    from app.main import create_app
+
+    db_file = tmp_path / "vercel_cold.db"
+    monkeypatch.setenv("VERCEL", "1")
+    app = create_app(db_path=db_file)
+    assert len(app.state.library.books) == 50
+    assert len(app.state.library.members) == 20
+
+    # Removing all books must persist; reloading must NOT re-add dummy data.
+    for book in app.state.library.list_all_books():
+        removed = app.state.library.remove_book(book.isbn)
+        delete_book_db(db_file, removed)
+
+    reloaded_app = create_app(db_path=db_file)
+    assert len(reloaded_app.state.library.books) == 0
